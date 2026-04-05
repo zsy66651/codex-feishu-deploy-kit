@@ -7,5 +7,4 @@ The original intent was to both build and publish this repo in one pass. The cur
 - a one-time `gh auth login`, or
 - another GitHub credential path supplied on this machine.
 
-The repo is still being prepared locally in full so the publish step is the only remaining external dependency.
-
+The repo has still been prepared locally in full, smoke-tested against a local extracted target checkout, and committed. The publish step is the only remaining external dependency.

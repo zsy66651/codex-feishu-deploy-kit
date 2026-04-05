@@ -42,10 +42,19 @@ npm test
 
 The later prompt-labeling fix passed with `39` tests successful.
 
+## Deployment Kit Smoke Test
+
+The deployment kit itself was also exercised:
+
+1. `Apply-Overlay.ps1 -DryRun` listed the expected overlay file set.
+2. `Validate-Setup.ps1` succeeded against the live local runtime checkout.
+3. `Install-CodexFeishuEnhanced.ps1 -SkipClone -SkipNpmInstall` succeeded against a local extracted copy of the target project.
+4. `Validate-Setup.ps1 -SkipRpcCheck` succeeded against that smoke-test target copy and passed `39` tests.
+
 ## Known Non-Blocking Warnings
 
 - plugin sync warnings from Codex were observed
 - GitHub CLI was installed locally but not authenticated
+- a direct `git clone` attempt to GitHub from this machine failed due local network reachability at the time of testing
 
 Neither of those warnings blocked the Feishu runtime behavior captured in this kit.
-
