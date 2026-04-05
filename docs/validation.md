@@ -56,5 +56,6 @@ The deployment kit itself was also exercised:
 - plugin sync warnings from Codex were observed
 - GitHub CLI was installed locally but not authenticated
 - a direct `git clone` attempt to GitHub from this machine failed due local network reachability at the time of testing
+- a later `gh auth login --web` device flow also failed on the local machine during GitHub OAuth token exchange
 
 Neither of those warnings blocked the Feishu runtime behavior captured in this kit.

@@ -2,7 +2,7 @@
 
 ## Yellow Drift: Publication Dependency
 
-The original intent was to both build and publish this repo in one pass. The current machine does not have an authenticated `gh` session, so successful GitHub publication may require either:
+The original intent was to both build and publish this repo in one pass. The current machine does not have a usable GitHub CLI auth session, and a live `gh auth login --web` attempt also hit a GitHub OAuth network timeout. Successful GitHub publication may therefore require either:
 
 - a one-time `gh auth login`, or
 - another GitHub credential path supplied on this machine.
